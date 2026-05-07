@@ -1,0 +1,130 @@
+
+body.index {
+    background: url("fundal acasa.webp") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.mental {
+    background: url("fundal sanatate men.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.nocivi {
+    background: url("fundal fumat.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.alimentatie {
+    background: url("fundal alimentatie.webp") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body.activitate {
+    background: url("fundal sport.avif") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* TITLURI */
+h1 {
+    text-align: center;
+}
+
+.main-title {
+    background-color: white;
+    padding: 60px;
+    border-radius: 12px;
+    width: 90%;
+    text-align: center;
+    color: black;
+    font-size: 40px;
+    text-shadow: 2px 2px 4px gray;
+    margin: 20px auto;
+}
+
+nav ul {
+    background-color: white;
+    border-radius: 8px;
+    width: 60%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 10px;
+}
+
+nav ul.small {
+    width: 10%;
+    flex-direction: column;
+}
+
+.section-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 80%;
+    margin: auto;
+}
+
+.section-box-large {
+    background-color: white;
+    padding: 60px;
+    border-radius: 12px;
+    width: 40%;
+}
+
+.white-text {
+    color: white;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 8px;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.flex-container {
+    display: flex;
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 90%;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    align-items: center;
+}
+
+.flex-text {
+    width: 60%;
+    padding-right: 20px;
+    text-align: justify;
+}
+
+.flex-image {
+    width: 40%;
+    text-align: center;
+}
+.text-mental {
+    color: white;
+}
+.text-Java {
+     text-align: center;
+     margin-top: 20px;
+}
+.rezultat-imc {
+    margin-top: 20px;
+     padding: 10px;
+      border-radius: 8px;
+}
+.cig-img {
+  width: 100%;
+}
